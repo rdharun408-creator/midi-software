@@ -74,6 +74,7 @@ export default function Dashboard({ presetsHook, midiState, isLiveMode = false, 
       case 'Pad': return 'bg-pink-500/10 text-pink-400 border-pink-500/15';
       case 'Percussion': return 'bg-lime-500/10 text-lime-400 border-lime-500/15';
       case 'Custom': return 'bg-indigo-500/10 text-indigo-400 border-indigo-500/15';
+      case 'PSR-S970': return 'bg-sky-500/10 text-sky-400 border-sky-500/15';
       default: return 'bg-slate-500/10 text-slate-400 border-slate-500/15';
     }
   };

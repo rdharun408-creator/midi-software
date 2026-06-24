@@ -1,6 +1,7 @@
 import React, { useState } from 'react';
 import Navigation from './components/Navigation';
 import ConnectKeyboard from './components/ConnectKeyboard';
+import Header from './components/Header';
 import Dashboard from './components/Dashboard';
 import MidiMonitor from './components/MidiMonitor';
 import UserGuide from './components/UserGuide';
@@ -17,6 +18,26 @@ export default function App() {
   const [isLocked, setIsLocked] = useState(false);
   const midiState = useMIDI({ enableLogging: activeTab === 'monitor' });
   const presetsHook = usePresets();
+
+  // Global key listener for spacebar sustain toggle
+  React.useEffect(() => {
+    const handleKeyDown = (e) => {
+      const activeEl = document.activeElement;
+      if (activeEl && (activeEl.tagName === 'INPUT' || activeEl.tagName === 'TEXTAREA' || activeEl.isContentEditable)) {
+        return;
+      }
+
+      if (e.code === 'Space') {
+        e.preventDefault();
+        midiState.sendSustain(!midiState.sustainActive);
+      }
+    };
+
+    window.addEventListener('keydown', handleKeyDown);
+    return () => {
+      window.removeEventListener('keydown', handleKeyDown);
+    };
+  }, [midiState.sustainActive, midiState.sendSustain]);
 
   const [isModalOpen, setIsModalOpen] = useState(false);
   const [editingPreset, setEditingPreset] = useState(null);
@@ -63,8 +84,10 @@ export default function App() {
         )}
         
         {/* Main Content Area: Offset on desktop for sidebar, add bottom padding on mobile for floating bar */}
-        <main className={`${isLocked ? '' : 'md:pl-72'} min-h-screen transition-all duration-300`}>
-          <div className={`max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 py-8 ${isLocked ? 'pb-8' : 'pb-28 md:pb-8'}`}>
+        <main className={`${isLocked ? '' : 'md:pl-72'} min-h-screen transition-all duration-300 flex flex-col`}>
+          <Header midiState={midiState} activeTab={activeTab} isLocked={isLocked} />
+          
+          <div className={`flex-1 max-w-7xl w-full mx-auto px-4 sm:px-6 lg:px-8 py-8 ${isLocked ? 'pb-8' : 'pb-28 md:pb-8'}`}>
             {/* Dynamic Page-Specific Warning Banner */}
             {isLocked && (
               <div className="bg-amber-500/10 border border-amber-500/25 text-amber-400 px-4 py-3.5 rounded-xl shadow-lg flex items-center gap-3 text-left animate-pulse mb-6">

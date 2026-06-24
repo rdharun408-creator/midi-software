@@ -811,10 +811,40 @@ const DEFAULT_PRESETS = [
   { id: uuidv4(), name: "Laser Gun", category: 'SFX', msb: 64, lsb: 0, program: 114, favorite: false, voiceNo: null },
   { id: uuidv4(), name: "Explosion", category: 'SFX', msb: 64, lsb: 0, program: 115, favorite: false, voiceNo: null },
   { id: uuidv4(), name: "Firework", category: 'SFX', msb: 64, lsb: 0, program: 116, favorite: false, voiceNo: null },
+  
+  // Yamaha PSR-S970 Mapped Voices (supporting PSR-I500 hardware)
+  { id: uuidv4(), name: "Concert Grand (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 1, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Ambient Piano (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 3, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Suitcase EP (S970)", category: 'PSR-S970', msb: 0, lsb: 114, program: 5, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Vintage Round Bass (S970)", category: 'PSR-S970', msb: 0, lsb: 116, program: 34, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Concert Guitar (S970)", category: 'PSR-S970', msb: 0, lsb: 116, program: 25, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Steel Acoustic (S970)", category: 'PSR-S970', msb: 0, lsb: 0, program: 26, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Shadow Guitar (S970)", category: 'PSR-S970', msb: 0, lsb: 117, program: 28, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Live Strings (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 49, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Symphonic Strings (S970)", category: 'PSR-S970', msb: 0, lsb: 115, program: 50, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Jazz Violin (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 41, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Silver Trumpet (S970)", category: 'PSR-S970', msb: 0, lsb: 115, program: 57, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Pop Horns (S970)", category: 'PSR-S970', msb: 0, lsb: 113, program: 62, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Tenor Sax (S970)", category: 'PSR-S970', msb: 0, lsb: 117, program: 67, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Soprano Sax (S970)", category: 'PSR-S970', msb: 0, lsb: 113, program: 65, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Sweet Flute (S970)", category: 'PSR-S970', msb: 0, lsb: 114, program: 74, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Rotor Organ (S970)", category: 'PSR-S970', msb: 0, lsb: 117, program: 19, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Harmonica (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 23, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Celtic Flute (S970)", category: 'PSR-S970', msb: 0, lsb: 115, program: 74, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Real Drums (S970)", category: 'PSR-S970', msb: 127, lsb: 0, program: 1, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "SFX Kit (S970)", category: 'PSR-S970', msb: 126, lsb: 0, program: 1, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Polar Pad (S970)", category: 'PSR-S970', msb: 0, lsb: 64, program: 96, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Gemini Pad (S970)", category: 'PSR-S970', msb: 104, lsb: 20, program: 91, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Slide Trombone (S970)", category: 'PSR-S970', msb: 0, lsb: 117, program: 58, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Concert Oboe (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 69, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Classical Clarinet (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 72, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Jazz Organ (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 17, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Vintage Amp Clean (S970)", category: 'PSR-S970', msb: 0, lsb: 112, program: 28, favorite: false, voiceNo: null },
+  { id: uuidv4(), name: "Hero Lead (S970)", category: 'PSR-S970', msb: 0, lsb: 114, program: 84, favorite: false, voiceNo: null },
 ];
 
 export const CATEGORIES = [
-  'All', 'Piano', 'Organ', 'Strings', 'Choir', 'Guitar', 'Bass', 'Brass', 'Flute', 'Indian', 'World', 'Drums', 'Pad', 'Percussion', 'SFX', 'Arpeggio', 'Custom'
+  'All', 'Piano', 'Organ', 'Strings', 'Choir', 'Guitar', 'Bass', 'Brass', 'Flute', 'Indian', 'World', 'Drums', 'Pad', 'Percussion', 'SFX', 'Arpeggio', 'PSR-S970', 'Custom'
 ];
 
 export function usePresets() {
@@ -824,7 +854,7 @@ export function usePresets() {
       try {
         const parsed = JSON.parse(saved);
         // Automatically migrate / update existing presets to include voiceNo if missing
-        return parsed.map(preset => {
+        const migrated = parsed.map(preset => {
           if (preset.voiceNo === undefined) {
             const match = DEFAULT_PRESETS.find(dp => 
               dp.name.toLowerCase() === preset.name.toLowerCase() ||
@@ -837,6 +867,11 @@ export function usePresets() {
           }
           return preset;
         });
+
+        // Merge in any default presets (like newly added PSR-S970 presets) that are not in localStorage
+        const existingNames = new Set(migrated.map(p => p.name.toLowerCase()));
+        const missingDefaults = DEFAULT_PRESETS.filter(dp => !existingNames.has(dp.name.toLowerCase()));
+        return [...migrated, ...missingDefaults];
       } catch (e) {
         console.error('Error parsing presets from localStorage', e);
       }

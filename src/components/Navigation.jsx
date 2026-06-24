@@ -105,27 +105,11 @@ export default function Navigation({ activeTab, setActiveTab, midiState, isLocke
         </div>
       </aside>
 
-      {/* Mobile Header Bar */}
-      <header className="md:hidden sticky top-0 z-30 w-full glass-header py-4 px-6 flex justify-between items-center">
-        <div className="flex items-center gap-2.5">
-          <div className="bg-gradient-to-tr from-indigo-500 via-purple-500 to-pink-500 p-1.5 rounded-lg text-white">
-            <Music size={16} />
-          </div>
-          <span className="font-extrabold text-sm tracking-tight bg-clip-text text-transparent bg-gradient-to-r from-white to-slate-300">
-            MIDI Voice
-          </span>
-        </div>
-        
-        {/* Compact status pill for mobile */}
-        <div className={`flex items-center gap-1.5 px-3 py-1.5 rounded-full text-xs font-semibold ${isConnected ? 'bg-emerald-500/10 text-emerald-400 border border-emerald-500/20' : 'bg-amber-500/10 text-amber-400 border border-amber-500/20'}`}>
-          <span className={`w-1.5 h-1.5 rounded-full ${isConnected ? 'bg-emerald-400 animate-pulse' : 'bg-amber-400 animate-pulse'}`}></span>
-          {isConnected ? 'Connected' : 'Disconnected'}
-        </div>
-      </header>
+      {/* Mobile navigation content will be rendered through the new global Header.jsx */}
 
       {/* Mobile Navigation Bar (Bottom-floating pill) */}
       <nav className="md:hidden fixed bottom-6 left-4 right-4 z-40 bg-[#0c0f17]/80 backdrop-blur-xl border border-white/5 rounded-2xl p-2 shadow-2xl">
-        <div className="flex justify-around items-center">
+        <div className="flex justify-around items-center overflow-x-auto hide-scrollbar gap-1 w-full">
           {navItems.map(item => {
             const Icon = item.icon;
             const isActive = activeTab === item.id;
@@ -135,7 +119,7 @@ export default function Navigation({ activeTab, setActiveTab, midiState, isLocke
                 key={item.id}
                 disabled={isItemLocked}
                 onClick={() => !isItemLocked && setActiveTab(item.id)}
-                className={`flex flex-col items-center gap-1 py-1.5 px-3.5 rounded-xl transition-all ${
+                className={`flex flex-col items-center gap-1 py-1.5 px-3.5 rounded-xl transition-all shrink-0 ${
                   isItemLocked
                     ? 'opacity-30 cursor-not-allowed text-slate-600'
                     : isActive 

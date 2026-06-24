@@ -71,6 +71,22 @@ export default function UserGuide() {
             </div>
           </div>
 
+          {/* Yamaha PSR-S970 Compatibility Card */}
+          <div className="glass-card p-6 border-indigo-500/20 bg-indigo-500/5 shadow-[0_0_20px_rgba(99,102,241,0.02)]">
+            <div className="flex items-start gap-3 text-indigo-200">
+              <BookOpen className="shrink-0 text-indigo-400 mt-0.5" size={20} />
+              <div>
+                <h4 className="font-extrabold text-sm text-indigo-400 mb-1">PSR-S970 Voice Mapping</h4>
+                <p className="text-xs text-indigo-300/80 leading-relaxed mb-2">
+                  To play flagship <strong>Yamaha PSR-S970 / PSR-970</strong> voices on your <strong>PSR-I500</strong> keyboard, select the voices from the <strong>PSR-S970</strong> category.
+                </p>
+                <p className="text-xs text-indigo-300/80 leading-relaxed">
+                  Since the PSR-I500 does not possess the high-end physical samples (such as Super Articulation! sound chips) of the workstation-tier S970, these patches have been intelligently re-mapped to trigger the closest-sounding high-quality instruments native to the PSR-I500.
+                </p>
+              </div>
+            </div>
+          </div>
+
           {/* understanding MIDI Values Card */}
           <div className="glass-card p-6 space-y-5">
             <h3 className="text-sm font-bold text-white uppercase tracking-wider flex items-center gap-2 border-b border-white/5 pb-3">
